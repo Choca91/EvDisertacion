@@ -22,15 +22,15 @@ Prototipo web responsive para docentes. Incluye:
 
 Para una publicación estática, también puedes subir `index.html` a GitHub Pages, Cloudflare Pages o un hosting HTTPS. No publiques datos reales de estudiantes en un repositorio público.
 
-## Activar sincronización en línea con Supabase
+## Inicio de sesión y Supabase
 
-1. Crea un proyecto en https://supabase.com/.
-2. En **SQL Editor**, ejecuta el contenido de `supabase.sql`.
-3. En **Authentication → Users**, crea un usuario para el docente. Usa una contraseña robusta y no compartas la cuenta.
-4. En **Project Settings → API**, copia la Project URL y la clave pública `anon`/`publishable`.
-5. Abre AulaEval → **Configuración**. Ingresa URL y clave pública, guarda y luego inicia sesión con el usuario docente.
-6. En el primer inicio se carga el espacio remoto si existe; si no existe, se sube el estado local actual.
-7. Para abrirlo en otro dispositivo, entra a la misma aplicación publicada, configura la misma URL/clave pública e inicia sesión con la misma cuenta.
+La app abre con una pantalla de login y ya trae incluida la conexión con el proyecto de Supabase (constantes `SUPABASE_URL` y `SUPABASE_ANON_KEY` al inicio del script), así que no hay que configurarla en cada dispositivo. La sesión queda recordada en cada navegador hasta que se cierra desde **Configuración → Cerrar sesión**.
+
+1. En Supabase, **SQL Editor**, ejecuta `supabase.sql`. Crea la tabla `teacher_workspaces` (datos de cada docente) y la tabla `usuarios` (nombre de usuario y rol `admin` o `docente`).
+2. Para crear un usuario: **Authentication → Users → Add user → Create new user**, con correo `usuario@profehector.app` y marcando *Auto Confirm User*. La fila en `usuarios` se crea sola.
+3. En la app se entra solo con el nombre de usuario (por ejemplo `profehector`); la app agrega `@profehector.app` por dentro.
+4. Las contraseñas no se guardan en la tabla `usuarios`: las guarda Supabase Auth cifradas.
+5. También existe la opción **Usar sin conexión**, que guarda los datos solo en ese navegador.
 
 ### Importante
 - La clave pública `anon`/`publishable` está diseñada para uso en el cliente junto con RLS. **Nunca** uses `service_role` o una clave secreta en el navegador.
