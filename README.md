@@ -10,6 +10,7 @@ Prototipo web responsive para docentes. Incluye:
 - Registro de puntajes y observaciones por estudiante.
 - Cálculo automático de nota chilena 1,0–7,0, con 60 % de exigencia predeterminada.
 - Historial con filtros, edición y eliminación.
+- Dashboard en Historial e informes: indicadores de rojo a verde según la nota (promedio general, aprobación, mejor tipo y tipo a reforzar), promedio por tipo de evaluación y tabla curso × tipo de evaluación; respeta los filtros.
 - Exportación CSV compatible con Excel (separador `;` y BOM UTF-8).
 - Persistencia local de respaldo en el navegador.
 - Integración opcional con Supabase para sincronizar el espacio de trabajo entre dispositivos.
