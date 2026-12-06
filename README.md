@@ -1,7 +1,11 @@
-# AulaEval — Evaluación de disertaciones
+# Profe Héctor — Evaluación de trabajos con rúbrica
 
 Prototipo web responsive para docentes. Incluye:
 - Rúbricas reutilizables con criterios y puntajes máximos.
+- Evaluación de cualquier trabajo asociado a una rúbrica (disertación, informe, proyecto, trabajo práctico, maqueta, guía, otro).
+- Modalidad individual o grupal: en grupal se agregan los integrantes y cada uno recibe su registro con el mismo puntaje.
+- Cursos en lista desplegable: 3° Programación, 4° Programación, 3° Administración y 3° Operaciones Portuarias.
+- Título o tema del trabajo con sugerencias de los temas usados antes.
 - Registro de puntajes y observaciones por estudiante.
 - Cálculo automático de nota chilena 1,0–7,0, con 60 % de exigencia predeterminada.
 - Historial con filtros, edición y eliminación.
