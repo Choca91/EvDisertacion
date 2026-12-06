@@ -6,7 +6,7 @@ Prototipo web responsive para docentes. Incluye:
 - Modalidad individual o grupal: en grupal se agregan los integrantes y cada uno recibe su registro con el mismo puntaje.
 - Cursos en lista desplegable: 3° Programación, 4° Programación, 3° Administración y 3° Operaciones Portuarias.
 - Título o tema del trabajo con sugerencias de los temas usados antes.
-- Cursos y estudiantes: se pega la lista de nombres de cada curso (uno por línea) y al evaluar se eligen tocando los nombres.
+- Cursos y estudiantes: se pega la lista de nombres de cada curso (uno por línea) y al evaluar se buscan escribiendo parte del nombre (texto predictivo).
 - Registro de puntajes y observaciones por estudiante.
 - Cálculo automático de nota chilena 1,0–7,0, con 60 % de exigencia predeterminada.
 - Historial con filtros, edición y eliminación.
